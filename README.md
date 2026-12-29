@@ -49,7 +49,7 @@ Record actual package versions, dataset selection, chunk settings, retrieval set
 
 - [x] EX1 baseline implementation and failure analysis completed.
 - [x] EX1 notebook uploaded to `notebooks/EX1_Naive_RAG.ipynb`.
-- [ ] EX2 chunking comparison.
+- [x] EX2 chunking comparison notebook uploaded; fixed-size, sentence-based and semantic chunking evaluated.
 - [ ] EX3 hybrid retrieval with RRF.
 - [ ] EX4 reranking.
 - [ ] EX5 knowledge graph.
