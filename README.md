@@ -29,14 +29,17 @@ This repository contains six experiments that progressively improve a product-ma
 Product-Manual-Troubleshooting-RAG/
 ├── notebooks/
 │   ├── EX1_Naive_RAG.ipynb
+│   ├── EX2_Chunking_Comparison.ipynb
+│   ├── EX3_Hybrid_Retrieval_RRF.ipynb
 │   └── README.md
 ├── docs/
 │   ├── EX1_Results.md
-│   └── EX2_Results.md
+│   ├── EX2_Results.md
+│   └── EX3_Results.md
 └── README.md
 ```
 
-The structure above is the intended layout. Add notebook and documentation files as each experiment is completed.
+Each experiment notebook and its results report are added as the experiment is completed.
 
 ## Dataset
 
@@ -51,7 +54,7 @@ Record actual package versions, dataset selection, chunk settings, retrieval set
 - [x] EX1 baseline implementation and failure analysis completed.
 - [x] EX1 notebook uploaded to `notebooks/EX1_Naive_RAG.ipynb`.
 - [x] EX2 chunking comparison notebook uploaded; fixed-size, sentence-based and semantic chunking evaluated.
-- [ ] EX3 hybrid retrieval with RRF.
+- [x] EX3 hybrid retrieval with RRF and NDCG@5 comparison.
 - [ ] EX4 reranking.
 - [ ] EX5 knowledge graph.
 - [ ] EX6 GraphRAG comparison.
