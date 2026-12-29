@@ -31,7 +31,8 @@ Product-Manual-Troubleshooting-RAG/
 │   ├── EX1_Naive_RAG.ipynb
 │   └── README.md
 ├── docs/
-│   └── EX1_Results.md
+│   ├── EX1_Results.md
+│   └── EX2_Results.md
 └── README.md
 ```
 
