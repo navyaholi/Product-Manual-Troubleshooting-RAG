@@ -31,11 +31,13 @@ Product-Manual-Troubleshooting-RAG/
 │   ├── EX1_Naive_RAG.ipynb
 │   ├── EX2_Chunking_Comparison.ipynb
 │   ├── EX3_Hybrid_Retrieval_RRF.ipynb
+│   ├── EX4_BGE_Reranking.ipynb
 │   └── README.md
 ├── docs/
 │   ├── EX1_Results.md
 │   ├── EX2_Results.md
-│   └── EX3_Results.md
+│   ├── EX3_Results.md
+│   └── EX4_Results.md
 └── README.md
 ```
 
@@ -55,6 +57,8 @@ Record actual package versions, dataset selection, chunk settings, retrieval set
 - [x] EX1 notebook uploaded to `notebooks/EX1_Naive_RAG.ipynb`.
 - [x] EX2 chunking comparison notebook uploaded; fixed-size, sentence-based and semantic chunking evaluated.
 - [x] EX3 hybrid retrieval with RRF and NDCG@5 comparison.
-- [ ] EX4 reranking.
+- [x] EX4 BGE reranking implementation and NDCG@5 evaluation.
+- [x] EX4 notebook uploaded to `notebooks/EX4_BGE_Reranking.ipynb`.
+- [x] EX4 results report uploaded to `docs/EX4_Results.md`.
 - [ ] EX5 knowledge graph.
 - [ ] EX6 GraphRAG comparison.
